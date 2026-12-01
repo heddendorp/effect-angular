@@ -42,7 +42,7 @@
     "@angular/forms": "^22.3.0",
     "@angular/platform-browser": "^22.3.0",
     "@angular/router": "^22.3.0",
-    "effect": "^4.1.5",
+    "effect": "^4.1.7",
     "rxjs": "~7.8.2",
     "tslib": "^2.9.1"
   },
